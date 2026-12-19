@@ -1,0 +1,82 @@
+[
+  {
+    "expression": "#include \"binder.h\"",
+    "replacement": "#include \"binder.h\"\n#include \"d60_abi.h\"",
+    "count": 1
+  },
+  {
+    "expression": "current->group_leader->pid",
+    "replacement": "d60_pid(d60_leader(current))",
+    "count": 2
+  },
+  {
+    "expression": "current->group_leader",
+    "replacement": "d60_leader(current)",
+    "count": 3
+  },
+  {
+    "expression": "current->pid",
+    "replacement": "d60_pid(current)",
+    "count": 9
+  },
+  {
+    "expression": "current->signal->rlim[RLIMIT_NICE].rlim_cur",
+    "replacement": "d60_rlimit(current, RLIMIT_NICE)",
+    "count": 1
+  },
+  {
+    "expression": "task_rlimit(proc->tsk, RLIMIT_NOFILE)",
+    "replacement": "d60_rlimit(proc->tsk, RLIMIT_NOFILE)",
+    "count": 1
+  },
+  {
+    "expression": "unlock_task_sighand(proc->tsk, &irqs)",
+    "replacement": "d60_unlock_sighand(proc->tsk, &irqs)",
+    "count": 1
+  },
+  {
+    "expression": "proc->tsk->cred->euid",
+    "replacement": "d60_euid(proc->tsk)",
+    "count": 1
+  },
+  {
+    "expression": "current->cred->euid",
+    "replacement": "d60_euid(current)",
+    "count": 3
+  },
+  {
+    "expression": "inode->i_private",
+    "replacement": "d60_inode_private(inode)",
+    "count": 1
+  },
+  {
+    "expression": "kzalloc(",
+    "replacement": "d60_kzalloc(",
+    "count": 6
+  },
+  {
+    "expression": "alloc_page(GFP_KERNEL | __GFP_HIGHMEM | __GFP_ZERO)",
+    "replacement": "d60_alloc_page()",
+    "count": 1
+  },
+  {
+    "expression": "map_vm_area(&tmp_area, PAGE_KERNEL,",
+    "replacement": "map_vm_area(&tmp_area, d60_page_kernel(),",
+    "count": 1
+  },
+  {
+    "expression": "static int __init binder_init(void)",
+    "replacement": "int d60_binder_init(void)",
+    "count": 1
+  },
+  {
+    "expression": "device_initcall(binder_init);",
+    "replacement": "/* Boot initcall redirected by offline image builder. */",
+    "count": 1
+  },
+  {
+    "expression": "static char *binder_devices_param = CONFIG_ANDROID_BINDER_DEVICES;",
+    "replacement": "static char *binder_devices_param = \"binder,hwbinder,vndbinder\";",
+    "count": 1
+  }
+]

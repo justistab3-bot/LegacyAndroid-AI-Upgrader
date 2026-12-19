@@ -1,0 +1,93 @@
+{
+  "base": "0xc0008000",
+  "stock_kernel_sha256": "e50698cdf293b2a93b094d5f59ae49f4230e9b4dc9bd1825d276673b3abba316",
+  "stock_zimage_bytes": 3704368,
+  "stock_image_bytes": 12138640,
+  "image_end_va": "0xc0b9b890",
+  "xz_start": "0x3d2c",
+  "old_xz_tail": "0x3885f4",
+  "tail_len": 60,
+  "tail_words": [
+    "0xb93890",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x3885f8",
+    "0x388a44",
+    "0x3d2c",
+    "0x388a40",
+    "0x388640",
+    "0x388630",
+    "0x930",
+    "0x388638",
+    "0x38863c",
+    "0x388634",
+    "0x0"
+  ],
+  "prefix_pointers": {
+    "0x2c": "0x388630",
+    "0x220": "0x388630",
+    "0x224": "0x388a48",
+    "0x228": "0x388630",
+    "0x22c": "0x3885f4",
+    "0x230": "0x388604",
+    "0x234": "0x38862c",
+    "0x238": "0x389a48"
+  },
+  "pic_refs": [
+    {
+      "load": "0x998",
+      "add": "0x9a0",
+      "literal": "0xa28",
+      "value": "0x387c5c",
+      "target": "0x388604"
+    },
+    {
+      "load": "0xa60",
+      "add": "0xa68",
+      "literal": "0xad8",
+      "value": "0x387b94",
+      "target": "0x388604"
+    },
+    {
+      "load": "0xd0c",
+      "add": "0xd10",
+      "literal": "0xeb8",
+      "value": "0x3878ec",
+      "target": "0x388604"
+    },
+    {
+      "load": "0x10c4",
+      "add": "0x10d4",
+      "literal": "0x111c",
+      "value": "0x387528",
+      "target": "0x388604"
+    },
+    {
+      "load": "0x1b4c",
+      "add": "0x1b54",
+      "literal": "0x1c18",
+      "value": "0x386aa8",
+      "target": "0x388604"
+    },
+    {
+      "load": "0x2548",
+      "add": "0x2554",
+      "literal": "0x33ac",
+      "value": "0x3860a8",
+      "target": "0x388604"
+    },
+    {
+      "load": "0x33d4",
+      "add": "0x33e4",
+      "literal": "0x3564",
+      "value": "0x385218",
+      "target": "0x388604"
+    }
+  ],
+  "binder_initcall_slot": "0xc0af2778",
+  "ion_init": "0xc0aa8ea0",
+  "binder_init": "0xc0aa8f1c",
+  "ashmem_init": "0xc0aa9a04",
+  "arm_memblock_init": "0xc0a8746c"
+}

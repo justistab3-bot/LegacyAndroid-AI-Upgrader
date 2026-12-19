@@ -1,0 +1,15 @@
+{
+  "image_sha256": "370750326c22b8fafc8526c32ecd03fcdb1b6aed9c255dc3c2a0beb0fe8bb066",
+  "boot_id": "a9d5d837-2a35-42af-a538-bee4537f60ad",
+  "fallback_restored_sha256": "08e560bace91ba089b011c5ae45f3b3885cfffe8e63df467082828906587d5f2",
+  "root_adb_after_reboot": true,
+  "nodes": {
+    "binder": "/dev/binder version rc=0 protocol=7 errno=0\r\r\n/dev/binder mmap=0xb6eb9000 errno=0\r\r\n/dev/binder SG rc=0 errno=0 consumed=48/48\r\r\n/dev/binder close completed",
+    "hwbinder": "/dev/hwbinder version rc=0 protocol=7 errno=0\r\r\n/dev/hwbinder mmap=0xb6ea6000 errno=0\r\r\n/dev/hwbinder SG rc=0 errno=0 consumed=48/48\r\r\n/dev/hwbinder close completed",
+    "vndbinder": "/dev/vndbinder version rc=0 protocol=7 errno=0\r\r\n/dev/vndbinder mmap=0xb6e42000 errno=0\r\r\n/dev/vndbinder SG rc=0 errno=0 consumed=48/48\r\r\n/dev/vndbinder close completed"
+  },
+  "policy28_loaded_in_ram": true,
+  "policy28_output": "policy version=28 bytes=283747 write=283747 errno=0",
+  "hardware_tested": true,
+  "logs": "E:\\\u597d\u8bb0\u661fD60\\work\\port_v6\\device_logs\\20261219-174706-binder-checks"
+}
